@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b43">
+  <title>AOZORA FINDER｜あなたの運命の一冊</title>
+  <meta name="description" content="15の質問から、青空文庫の作品との出会いを探す読書診断。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AOZORA FINDER トップ">
+      <span class="brand-mark" aria-hidden="true">⌁</span>
+      <span><strong>AOZORA</strong><small>F I N D E R</small></span>
+    </a>
+    <a class="header-link" href="#about">ABOUT</a>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">A BOOK THAT FINDS YOU</p>
+        <h1>青空文庫から、<br>あなたの<span>運命の一冊</span>を。</h1>
+        <p class="hero-lead">今の気分や、ものの見方にぴったりの物語を。<br>15の質問に答えて、新しい本との出会いを見つけよう。</p>
+        <button class="button button-gold" id="start-button">読書診断をはじめる <span aria-hidden="true">→</span></button>
+        <p class="hero-note">所要時間：約3分　／　登録不要</p>
+      </div>
+      <div class="hero-art" aria-label="本としおりのイラスト">
+        <div class="moon"></div>
+        <div class="book-shadow"></div>
+        <div class="book-visual">
+          <div class="book-spine"></div>
+          <div class="book-cover">
+            <span class="cover-small">AOZORA FINDER</span>
+            <span class="cover-rule"></span>
+            <span class="cover-title">物語の<br>向こうへ。</span>
+            <span class="cover-bottom">YOUR NEXT STORY</span>
+          </div>
+        </div>
+        <span class="art-star star-one">✳</span><span class="art-star star-two">✧</span>
+        <span class="art-caption">THE IMAGINARIUM</span>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">HOW IT WORKS</p>
+      <h2>質問に答えるだけ。<br>本との出会いが、ここから始まる。</h2>
+      <div class="steps">
+        <article><span>01</span><h3>気分を選ぶ</h3><p>15の質問に、直感で答えてみよう。</p></article>
+        <article><span>02</span><h3>読書タイプを診断</h3><p>回答から、今のあなたの読書傾向を見つける。</p></article>
+        <article><span>03</span><h3>一冊と出会う</h3><p>青空文庫の作品から、おすすめの一冊を紹介。</p></article>
+      </div>
+    </section>
+
+    <section class="quiz-section hidden" id="quiz-section" aria-live="polite">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR READING COMPASS</p>
+        <h2>あなたの読書診断</h2>
+        <p>考えすぎず、今の気分に近いものを選んでね。</p>
+      </div>
+      <div class="quiz-card">
+        <div class="progress-row"><span id="question-count">QUESTION 01 / 15</span><span id="progress-percent">7%</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        <h3 id="question-text"></h3>
+        <div class="choices" id="choices"></div>
+        <div class="quiz-actions">
+          <button class="text-button" id="back-button" disabled>← ひとつ戻る</button>
+          <span class="selection-hint" id="selection-hint">選択肢を選んでね</span>
+          <button class="button button-navy" id="next-button" disabled>次へ →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="result-section hidden" id="result-section" aria-live="polite">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR ONE AND ONLY</p>
+        <h2>あなたの運命の一冊</h2>
+        <p>回答から見つけた、今のあなたにおすすめしたい作品。</p>
+      </div>
+      <article class="result-card">
+        <p class="result-label">YOUR READING TYPE</p>
+        <h3 id="type-name"></h3>
+        <p id="type-description" class="type-description"></p>
+        <div class="result-divider"></div>
+        <p class="result-label">RECOMMENDED BOOK</p>
+        <div class="recommended-book">
+          <div class="mini-book" aria-hidden="true"><span>AOZORA<br>LIBRARY</span></div>
+          <div>
+            <p class="book-genre" id="book-genre"></p>
+            <h3 id="book-title"></h3>
+            <p class="book-author" id="book-author"></p>
+          </div>
+        </div>
+        <p class="recommend-reason" id="recommend-reason"></p>
+        <a class="button button-gold official-link" href="https://www.aozora.gr.jp/" target="_blank" rel="noopener">青空文庫で作品を探す ↗</a>
+        <p class="link-note">※青空文庫のトップページが開きます。作品名で検索してください。</p>
+      </article>
+      <div class="result-actions">
+        <button class="button button-navy" id="retry-button">もう一度診断する</button>
+        <button class="text-button" id="home-button">トップへ戻る</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="#top">AOZORA FINDER</a>
+    <p>青空文庫から、あなたの運命の一冊を。</p>
+    <small>本サイトは青空文庫を利用した読書診断の試作版です。青空文庫とは別個の非公式サイトです。</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
